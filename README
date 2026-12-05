@@ -3,3 +3,5 @@ TP Yocto - a3s001
 Ce dépôt contient notre layer meta-esme pour la Raspberry Pi Zero W, avec Yocto Scarthgap.
 
 Il regroupe les recettes et les réglages du TP, sans modifier les layers fournis. Le layer est activé avec sa dépendance raspberrypi.
+
+Le template de build est disponible dans meta-esme/conf/templates/esme-pizerow.conf.

@@ -1,0 +1,5 @@
+Pour préparer un nouveau build :
+cd ~/w/src
+export TEMPLATECONF="$PWD/esme-a3s001/meta-esme/conf/templates/esme-pizerow.conf"
+. poky/oe-init-build-env ~/w/build-esme
+bitbake rpi-test-image
