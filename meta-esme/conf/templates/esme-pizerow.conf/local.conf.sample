@@ -287,3 +287,4 @@ DL_DIR ?= "${TOPDIR}/../.downloads"
 SSTATE_DIR ?= "${TOPDIR}/../.sstate"
 LICENSE_FLAGS_ACCEPTED += "synaptics-killswitch"
 
+PREFERRED_VERSION_libgpiod = "1.6.5"

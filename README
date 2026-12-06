@@ -2,6 +2,6 @@ TP Yocto - a3s001
 
 Ce dépôt contient notre layer meta-esme pour la Raspberry Pi Zero W, avec Yocto Scarthgap.
 
-Il regroupe les recettes et les réglages du TP, sans modifier les layers fournis. Le layer est activé avec sa dépendance raspberrypi.
+L’image rpi-test-image inclut le programme de clignotement de la GPIO 26 et son service de démarrage. Le système racine est en lecture seule.
 
-Le template de build est disponible dans meta-esme/conf/templates/esme-pizerow.conf.
+Le template meta-esme/conf/templates/esme-pizerow.conf prépare la configuration du build. Il reste ensuite à lancer bitbake rpi-test-image.

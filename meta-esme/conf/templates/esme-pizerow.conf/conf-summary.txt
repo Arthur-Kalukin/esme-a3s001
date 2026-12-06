@@ -1,1 +1,1 @@
-Configuration du TP a3s001 pour la Raspberry Pi Zero W, avec Yocto Scarthgap.
+Configuration finale du TP a3s001 : GPIO 26 et rootfs en lecture seule.
